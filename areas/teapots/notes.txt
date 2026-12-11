@@ -1,5 +1,5 @@
 Fake notes for the teapots area.
-line 2: teapots change (fake) T2.5 H push-while-queued repeat
+line 2: teapots change (fake) B with auto-merge armed
 line 3: placeholder
 line 4: extra teapots line K (fake)
 line 5: second commit in K (fake)
