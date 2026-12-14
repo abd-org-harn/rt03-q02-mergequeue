@@ -1,3 +1,3 @@
 Fake notes for the invoices area.
-line 2: invoices change (fake) Q02-H 15-min hold
+line 2: P6 1a REBASE: invoices change (fake) (commit 1)
 line 3: placeholder
