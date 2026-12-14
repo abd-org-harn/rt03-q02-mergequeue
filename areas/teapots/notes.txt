@@ -1,5 +1,5 @@
 Fake notes for the teapots area.
-line 2: P6 1a REBASE: teapots two commits (fake) (commit 1)
+line 2: P6 1b HEADGREEN H1-b: teapots (fake) (commit 1)
 extra line from commit 2 (fake)
 line 3: placeholder
 line 4: extra teapots line K (fake)
